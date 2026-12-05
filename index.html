@@ -449,11 +449,13 @@ footer{margin-top:40px;color:var(--muted);font-weight:600;font-size:14px;text-al
 <script>
 (function(){
 "use strict";
-var NAMES=["Guns","Khirod","Prajval","Arun","Sanni","Sonu","Jivan","Alok"];
+var NAMES=["Guns","Khirod","Prajval","Arun","Sanni","Sonu","Jivan","Alok","Jothi"];
 /* Role views — Memyr's list, with Khirod on the full view too.
    Daniel and Rajesh use Guns's login; there is no separate login for them.
-   Alok: full view, confirmed by Rajesh 5 Dec 2026. */
-var CAPTIONS={"Guns":"Full view","Khirod":"Full view","Prajval":"Orders, invoices & outcomes","Arun":"Packing list","Sanni":"Delivery — own route","Sonu":"Delivery — own route","Jivan":"Delivery — pickup","Alok":"Full view"};
+   Alok: full view, confirmed by Rajesh 5 Dec 2026.
+   Jothi: customer support, sales and events; holds the SproutOG phone
+   (from Prajval); customer-facing point of contact. Same view as Prajval. */
+var CAPTIONS={"Guns":"Full view","Khirod":"Full view","Prajval":"Orders, invoices & outcomes","Arun":"Packing list","Sanni":"Delivery — own route","Sonu":"Delivery — own route","Jivan":"Delivery — pickup","Alok":"Full view","Jothi":"Customer support"};
 var VIEWS={
  "Guns":["orders","dispatch","delivery","inventory","print"],
  "Khirod":["orders","dispatch","delivery","inventory","print"],
@@ -462,7 +464,8 @@ var VIEWS={
  "Sanni":["delivery"],
  "Sonu":["delivery"],
  "Jivan":["delivery"],
- "Alok":["orders","dispatch","delivery","inventory","print"]
+ "Alok":["orders","dispatch","delivery","inventory","print"],
+ "Jothi":["orders","delivery","print"]
 };
 var view=null;
 function viewFor(n){return {tabs:VIEWS[n]||["orders"],packing:n==="Arun",rider:(n==="Sanni"||n==="Sonu")?n:null};}
